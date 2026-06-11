@@ -12,14 +12,7 @@ import { ToastContainer, toast } from "react-toastify";
 import S3FileUpload from "react-s3";
 import { Buffer } from "buffer";
 
-window.Buffer = window.Buffer || Buffer;
-const config = {
-  bucketName: "reddex-assets",
-  dirName: "uploads" /* optional */,
-  region: "us-east-2",
-  accessKeyId: ">>>>>>>>>",
-  secretAccessKey: ">>>>>>>>>",
-};
+
 
 const EditAccountDetails = () => {
   const fileInput = useRef(null);

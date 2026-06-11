@@ -13,13 +13,13 @@ import S3FileUpload from "react-s3";
 import { Buffer } from "buffer";
 
 window.Buffer = window.Buffer || Buffer;
-// const config = {
-//   bucketName: "reddex-assets",
-//   dirName: "uploads" /* optional */,
-//   region: "us-east-2",
-//   accessKeyId: "AKIAQFJQBDV3S4TESL5I",
-//   secretAccessKey: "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",
-// };
+const config = {
+  bucketName: "reddex-assets",
+  dirName: "uploads" /* optional */,
+  region: "us-east-2",
+  accessKeyId: ">>>>>>>>>",
+  secretAccessKey: ">>>>>>>>>",
+};
 
 const EditAccountDetails = () => {
   const fileInput = useRef(null);

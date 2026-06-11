@@ -1,0 +1,44 @@
+
+
+.fnt-16 {
+    font-size: 16px;
+}
+
+.modifier-group {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .order-received-wrapper {
+    .delete-description {
+      color: #868686;
+      font-size: 15px;
+      font-weight: 500;
+    }
+  }
+
+.menu-delete {
+    background-color: #F7E6E7;
+    border: 1px solid #DC4D42;
+    color: #DC4D42;
+    padding: 12px 15px;
+    width: fit-content;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .create-product {
+    background: #dc4d42;
+    color: #fff;
+    padding: 12px 15px;
+    width: fit-content;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }

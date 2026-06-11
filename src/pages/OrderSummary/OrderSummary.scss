@@ -1,0 +1,115 @@
+.fnt-18 {
+    font-size: 18px !important;
+
+}
+
+/* Timeline Container */
+.timeline {
+    background: #fff;;
+    margin: 20px auto;
+    padding: 20px;
+  }
+  
+  /* Outer Layer with the timeline border */
+  .outer {
+    border-left: 2px dashed #333;
+  }
+  
+  /* Card container */
+  .card {
+    position: relative;
+    margin: 0 0 20px 20px;
+    padding: 10px;
+    background: #fff;
+    color: gray;
+    border-radius: 8px;
+    max-width: 400px;
+  }
+  
+  /* Information about the timeline */
+  .info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    .order-status {
+        font-size: 18px;
+    }
+  }
+  
+  /* Title of the card */
+  .title {
+    // color: orangered;
+    position: relative;
+  }
+  
+  /* Timeline dot  */
+  .title::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: white;
+    border-radius: 999px;
+    left: -39px;
+    border: 3px solid orangered;
+  }
+
+.status-heading {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.order-drawer-wrapper {
+    border-radius: 15px;
+    padding: 20px;
+    .order-summary {
+        font-size: 18px;
+        font-weight: 500;
+    }
+    .menu-item-name {
+        color: #4D4D4D;
+        font-size: 16px;
+        font-weight: 300;
+    }
+    .number {
+        color: #1C204E;
+        font-size: 18px;
+        font-weight: 500;
+    }
+    .total-amount {
+        color: #E26351;
+        font-size: 18px;
+        font-weight: 600;
+    }
+}
+
+.order-status-wrapper {
+    text-align: center;
+    .order-status {
+        font-size: 20px;
+        font-weight: 500;
+
+    }
+    .order-status-des {
+        font-size: 18px;
+        color: #767676;
+        font-weight: 300;
+    }
+}
+
+.view-cart-wrapper-home {
+    .order-summary {
+        font-size: 18px;
+        font-weight: 500;
+
+    }
+    .btn-wrap-order-status {
+        border: 1px solid #D8D8D8;
+        background-color: #FDFDFD;
+        padding: 20px;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        border-radius: 20px 20px 0 0;
+    }
+}

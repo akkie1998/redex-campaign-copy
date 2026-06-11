@@ -1,0 +1,29 @@
+.clawdaddy-product-name {
+    font-size: 29px;
+    font-weight: 600;
+}
+.landing-page-height {
+    height: calc(100% - 200px);
+    overflow: auto;
+}
+.restaurant-wrapper {
+    display: flex;
+    align-items: center;
+    .status {
+        font-size: 16px;
+        color: #388188;
+        font-weight: 600;
+    }
+    .welcome {
+        font-size: 16px;
+    }
+}
+
+.restaurant-detail-wrapper {
+    display: flex;
+    align-items: center; 
+    .rating {
+        font-size: 16px;
+        font-weight: 600;
+    }
+}

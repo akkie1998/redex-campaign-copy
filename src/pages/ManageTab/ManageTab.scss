@@ -1,0 +1,93 @@
+.manage-tab-container {
+    background: #F9FBFC;
+}
+.manage-tab-wrapper {
+    padding: 15px;
+    background: #fff;
+}
+
+
+
+.pointer {
+    cursor: pointer;
+}
+
+.modal-wrapper {
+    .header-shadow {
+        box-shadow: rgb(0 0 0 / 3%) 0px 3px 0px;
+    }
+    .modifier-group {
+        font-size: 21px;
+        font-weight: 600;
+      }
+      .delete-description {
+          font-size: 17px;
+          padding: 25px 0;
+          color: #1C204E;
+      }
+    
+    .create-product {
+        background: #dc4d42;
+        color: #fff;
+        padding: 12px 15px;
+        width: fit-content;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    
+      .menu-delete {
+        background-color: #F7E6E7;
+        border: 1px solid #DC4D42;
+        color: #DC4D42;
+        padding: 12px 15px;
+        width: fit-content;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+}
+
+
+
+.no-order-display {
+    font-size: 16px;
+    font-weight: 500;
+    border-top: 1px solid #F1F1F1;
+    border-bottom: 1px solid #F1F1F1;
+    padding: 15px;
+    background: #fff;
+}
+
+.manage-tab {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.share-link {
+    background: #EFEFEF;
+    font-size: 16px;
+    padding: 8px 10px;
+    border-radius: 20px;
+}
+
+// .account-container {
+//     display: flex;
+//     align-items: center;
+//     .MuiSvgIcon-root {
+//         font-size: 24px !important;
+//     }
+//     .logo {
+//         color: #4D4D4D;
+//         font-size: 23px;
+//         font-weight: 600;
+//         padding: 22px 0;
+//     }
+
+// }

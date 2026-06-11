@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g id="Group_29921" data-name="Group 29921" transform="translate(867.481 -7977.167)">
+    <g id="Group_27353" data-name="Group 27353" transform="translate(-1111.481 7532.018)">
+      <g id="Group_29920" data-name="Group 29920">
+        <g id="Group_29919" data-name="Group 29919">
+          <g id="Group_29918" data-name="Group 29918">
+            <circle id="Ellipse_2920" data-name="Ellipse 2920" cx="32" cy="32" r="32" transform="translate(244 445.149)" fill="#e26351"/>
+          </g>
+        </g>
+      </g>
+      <path id="Path_27336" data-name="Path 27336" d="M1.444,1.444,2.09.153A1.444,1.444,0,0,0,.043,1.795ZM24.556,13l.646,1.292a1.444,1.444,0,0,0,0-2.584ZM1.444,24.556l-1.4-.35A1.444,1.444,0,0,0,2.09,25.847ZM.8,2.736,23.91,14.292,25.2,11.708,2.09.153ZM23.91,11.708.8,23.264,2.09,25.847,25.2,14.292ZM2.846,24.906,5.735,13.35l-2.8-.7L.043,24.205ZM5.735,12.65,2.846,1.094l-2.8.7L2.932,13.35Zm-1.4,1.795H24.556V11.556H4.333Z" transform="translate(259.615 475.15) rotate(-45)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

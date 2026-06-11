@@ -1,0 +1,62 @@
+.tip-wrapper {
+    border: 1px solid;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px;
+    .tip-percentage {
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .tip-price{ 
+        font-size: 14px;
+    }
+}
+.selected-tip {
+    background-color: #000000;
+    color: #fff;
+}
+.view-cart-wrapper {
+    background: #F9FBFC;
+    .voucher {
+        border-bottom: 1px solid #EBEBEB;
+        padding: 20px;
+    }
+    .voucher-name {
+        font-size: 16px;
+        font-weight: 600;
+    }
+    .payment-container {
+        border-top: 1px solid #EBEBEB;
+        border-bottom: 1px solid #EBEBEB;
+        strong {
+            font-size: 17px;
+        }
+    }
+    .remove {
+        border: 1px solid;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .add-items {
+        font-size: 16px;
+        background: #EFEFEF;
+        padding: 8px 15px;
+        border-radius: 20px;
+    }
+    .table-top {
+        padding: 15px;
+        background: #fff;
+        .head {
+            font-size: 22px;
+            font-weight: 600;
+        }
+        .table-number {
+            border: 1px solid;
+            border-radius: 20px;
+            padding: 8px 25px;
+        }
+    }
+}

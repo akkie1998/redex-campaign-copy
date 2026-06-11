@@ -1,0 +1,61 @@
+.fnt-16 {
+    font-size: 16px;
+}
+
+.order-receipt-height {
+    height: calc(100% - 100px);
+    overflow: auto;
+}
+
+.order-wrapper {
+    border: 1px solid #E0E0E7;  
+    border-radius: 5px;
+    .calender-date {
+        background-color: #E26351;
+        color: #fff;
+        padding: 8px 24px;
+        font-size: 28px;
+        border-radius: 5px 5px 0 0;
+    }
+    .calender-day {
+        margin-top: 1px;
+        background-color: #F0988C;
+        color: #fff;
+        font-size: 16px;
+        border-radius: 0 0 5px 5px ;
+        text-align: center;
+    }
+    .calender {
+        padding: 16px;
+        .store-dine-in {
+            font-size: 18px;
+            color: #2C92ED;
+        }
+        .price {
+            font-size: 20px;
+            font-weight: 600;
+        }
+        .item-included {
+            color: #4D4D4D;
+            font-size: 14px;
+        }
+    }
+    .in-progress {
+        padding: 8px 10px;
+        background: #F3ECDF;
+        color: #B57816;
+        height: fit-content;
+        border-radius: 5px;
+    }
+    .order-btn {
+        border-top: 1px solid #E0E0E7;
+        background-color: #FAFBFD;
+        padding: 12px;
+    }
+}
+
+
+.order-receipt-container {
+    border-bottom: 1px solid #E0E0E7;
+
+}

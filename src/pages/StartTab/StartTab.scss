@@ -1,0 +1,27 @@
+
+
+.card-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #E26351;
+    padding: 10px;
+    border-radius: 5px;
+    .card-fnt {
+        font-size: 18px;
+        color: #4D4D4D;
+    }
+}
+
+.p-font {
+    font-size: 14px !important;
+    color: #4D4D4D;
+}
+
+.verify-otp-txt {
+    font-size: 24px;
+}
+
+.signup-btn {
+    border-top: 2px solid #E3E5EB;
+}

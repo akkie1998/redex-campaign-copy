@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54">
+  <g id="Group_29929" data-name="Group 29929" transform="translate(1250 -7472.999)">
+    <g id="Group_28599" data-name="Group 28599" transform="translate(-1323.317 7057.426)">
+      <g id="Ellipse_676" data-name="Ellipse 676" transform="translate(73.317 415.573)" fill="rgba(226,99,81,0.1)" stroke="rgba(226,99,81,0.27)" stroke-linecap="round" stroke-width="2" stroke-dasharray="8">
+        <circle cx="27" cy="27" r="27" stroke="none"/>
+        <circle cx="27" cy="27" r="26" fill="none"/>
+      </g>
+      <g id="Group_29073" data-name="Group 29073" transform="translate(1.5 1.5)">
+        <g id="Ellipse_2957" data-name="Ellipse 2957" transform="translate(87.317 429.573)" fill="none" stroke="#e26351" stroke-width="2">
+          <circle cx="11.5" cy="11.5" r="11.5" stroke="none"/>
+          <circle cx="11.5" cy="11.5" r="10.5" fill="none"/>
+        </g>
+        <g id="Group_29072" data-name="Group 29072" transform="translate(94.581 434.718)">
+          <path id="Path_27339" data-name="Path 27339" d="M0,4.237a1.059,1.059,0,0,0,2.118,0ZM4.237,7.414V6.355A1.059,1.059,0,0,0,3.178,7.414ZM3.178,8.473a1.059,1.059,0,0,0,2.118,0ZM2.118,4.237A2.118,2.118,0,0,1,2.475,3.06L.714,1.883A4.237,4.237,0,0,0,0,4.237ZM2.475,3.06a2.118,2.118,0,0,1,.951-.78L2.615.323a4.237,4.237,0,0,0-1.9,1.56Zm.951-.78A2.118,2.118,0,0,1,4.65,2.159L5.063.081A4.237,4.237,0,0,0,2.615.323ZM4.65,2.159a2.118,2.118,0,0,1,1.085.58l1.5-1.5A4.237,4.237,0,0,0,5.063.081Zm1.085.58a2.118,2.118,0,0,1,.58,1.085L8.392,3.41A4.237,4.237,0,0,0,7.232,1.241Zm.58,1.085a2.118,2.118,0,0,1-.121,1.224l1.957.811A4.237,4.237,0,0,0,8.392,3.41ZM6.194,5.047A2.118,2.118,0,0,1,5.414,6L6.59,7.759a4.237,4.237,0,0,0,1.56-1.9ZM5.414,6a2.118,2.118,0,0,1-1.177.357V8.473A4.237,4.237,0,0,0,6.59,7.759ZM3.178,7.414V8.473H5.3V7.414Z" transform="translate(0 0)" fill="#e26351"/>
+          <circle id="Ellipse_2956" data-name="Ellipse 2956" cx="1.106" cy="1.106" r="1.106" transform="translate(2.91 10.778)" fill="#e26351"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

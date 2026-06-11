@@ -1,0 +1,233 @@
+.fnt-18 {
+    font-size: 18px !important;
+}
+
+.home-container-height {
+    overflow: auto;
+    height: calc(100% - 185px);
+}
+
+.view-cart-wrapper-home {
+    .cart-item-count {
+        padding: 4px 8px;
+        background-color: #fff;
+        font-size: 20px;
+        border-radius: 5px;
+        color: #da4949;
+        font-weight: 600;
+    }
+    .btn-wrap {
+        background-color: #F6F6F6;
+        padding: 20px;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    }
+    .view-cart-btn {
+        width: 100%;
+    }
+}
+.menu-box {
+    padding: 20px;
+    border: 1px solid #EBEBEB;
+    border-radius: 5px;
+    background-color: #fff;
+}
+.menu-drawer-wrapper {
+    border-radius: 15px;
+    padding: 20px;
+    .header-wrapper {
+        .name {
+            font-size: 20px;
+            font-weight: 600;
+        }
+        .time {
+            font-size: 16px;
+            color: #9f9c9c;
+        }
+
+    }
+    .menu-item-name {
+        border-bottom: 1px solid #EBEBEB;
+        .fnt-16 {
+            font-size: 16px;
+        }
+    }
+}
+.MuiTabs-flexContainer {
+    padding-left: 40px !important;
+}
+.happy-hours-items {
+    .grid-container {
+        display: flex;
+        flex-wrap: nowrap !important;
+        overflow: auto;
+    }
+}
+.MuiTab-textColorInherit {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+.MuiPaper-rounded {
+    display: flex;
+    align-items: center;
+}
+.MuiSvgIcon-root {
+    font-size: 24px !important;
+}
+.featured-section {
+    background: #F7FAFD;
+    .popular-item {
+        color: #1C204E;
+        font-size: 20px !important;
+        font-weight: 600 !important;
+    }
+    .popular {
+        background: #C14B2D;
+        color: #fff;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 4px 8px;
+        border-radius: 5px;
+    }
+    .item-price {
+        font-size: 14px;
+        font-weight: 600;
+        color: #C14B2D;
+    }
+    .stroked-price {
+        font-size: 14px;
+        color: #5D5F62;
+        text-decoration: line-through;
+        padding-left: 10px;
+    }
+}
+.loyality-container-height {
+    height: calc(100% - 77px);
+    overflow: auto;
+}
+.loyality-drawer-wrapper {
+    border-radius: 15px;
+    .loyality-container {
+        .loyality-header {
+            background: #F8F8F8;
+            padding: 24px;
+            border-bottom: 1px solid #EBEBEB;
+        }
+        .profile-name {
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .edit-profile {
+            font-size: 16px;
+            color: #E26351;
+        }
+        .loyality-tab {
+            background: #F8F8F8;
+            border-bottom: 1px solid #EBEBEB;
+            .MuiPaper-elevation1 {
+                box-shadow: none !important;
+            }
+            .MuiTab-root {
+                min-width: 120px !important;
+            }
+        }
+        .non-loyality-member {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .loyality-points {
+            border: 1px solid #E26351;
+            padding: 10px 16px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            .points {
+                font-size: 32px;
+                font-weight: 700;
+                color: #DD564C;
+
+            }
+            .text {
+                color: #5D5F62;
+                font-size: 24px;
+
+            }
+        }
+        .description {
+            font-size: 14px;
+            color: #797979;
+        }
+        .loyality-member-container {
+            background: #F8F8F8;
+            border: 1px solid #EBEBEB;
+            padding: 16px;
+            margin-top: 16px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+        }
+        .loyality-benifits-container {
+            border: 1px solid #EBEBEB;
+            padding: 16px;
+            margin-top: 16px;
+            border-radius: 5px;
+            .achievements-list-item {
+                text-align: center;
+                .master {
+                    font-size: 20px;
+                    font-weight: 600;
+                }
+
+            }
+            .activity-point {
+                background: #FBF3F1;
+                border-radius: 5px;
+                border: 1px solid #E26351;
+                padding: 8px 6px;
+                text-align: center;
+                .earned {
+                    color: #E26351;
+                    font-size: 20px;
+                    font-weight: 600;
+
+                }
+                .points {
+                    color: #E26351;
+                    font-size: 12px;
+                    font-weight: 300;
+                }
+            }
+            .points, .spent {
+                color: #DD564C;
+                font-size: 16px !important;
+                text-transform: uppercase;
+                font-weight: 600;
+            }
+            .loyality-list-item {
+                padding: 20px 0;
+                border-bottom: 1px solid #EBEBEB;
+                .heading {
+                    font-size: 16px;
+                    font-weight: 600;
+
+                }
+                .value {
+                    font-size: 14px;
+                    color: #868686;
+                }
+            }
+            .redeem-btn {
+                background: #F9EDEB;
+                color: #DD564C;
+                border-radius: 5px;
+                padding: 8px 10px;
+
+            }
+            .earn-description {
+                font-size: 18px;
+            }
+      
+        }
+    }
+}

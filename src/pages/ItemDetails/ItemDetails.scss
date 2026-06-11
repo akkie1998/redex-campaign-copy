@@ -1,0 +1,96 @@
+.item-detail-height {
+    height: calc(100% - 555px);
+    overflow: auto;
+}
+.item-bg {
+    background: #F7FAFD;
+    .selected-label {
+        align-items: center;
+        background: #fff;
+        border: 1px solid #bfc0c1;
+        border-radius: 15px;
+        color: #5d5f62;
+        display: flex;
+        font-size: 14px;
+        font-weight: 400;
+        margin-left: 15px;
+        padding: 5px 16px 5px 5px;
+    }
+
+    .product-detail-bottom {
+        margin: 18px 0 18px 0 !important;
+    }
+
+    .add-categories {
+        align-items: center;
+        border-radius: 20px;
+        cursor: pointer;
+        display: flex;
+    }
+    
+    .product-label-font {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .product-top-border {
+        border-top: 1px solid #bfc0c1;
+        border-bottom: 1px solid #bfc0c1;
+    }
+}
+
+.upsell-modal-body {
+    height: 100%;
+    overflow: auto;
+}
+
+
+.t-price {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.modal-product-detail {
+
+    .title{
+        font-size: 20px !important;
+        font-weight: 600;
+    }
+    .desciption {
+        font-size: 18px;
+        color: #868686;
+        font-weight: 200;
+    }
+}
+
+.upsell-details {
+    border-bottom: 1px solid #D1CACA;
+    .choose-serving {
+        font-size: 16px;
+        font-weight: 600;
+
+    }
+    .required {
+        background-color: #F7F6F6;
+        padding: 0px 15px;;
+        color: #707070;
+        border: 1px solid #707070;
+        border-radius: 25px;
+        display: flex;
+        align-items: center;
+    }
+    .select-one {
+        color: #8E8787;
+        font-size: 14px;
+    }
+    .upsell-product {
+        .name {
+            color: #6F6161;
+            font-size: 18px;
+        }
+    }
+}
+
+.light-blue-bg {
+    background-color: #F7FAFD;
+}
